@@ -1,6 +1,6 @@
 # rabbitMQ_node
 
-1) скачать RabbitMQ (через docker)
+1) скачать и установить RabbitMQ (или использовать через docker)
 2) запустить сервер RabbitMQ
 ---
 3) запустить прослушивание (npm run consumer) в одном терминале
